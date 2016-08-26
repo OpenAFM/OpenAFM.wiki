@@ -1,7 +1,7 @@
 # Open AFM
 _Driving the development of an Open-source Atomic Force Microscope_ :microscope:
 
-1. [What is AFM?]
+[1. What is AFM?]
 1. [So What is **OpenAFM**?]
 1. [Wait, but Why?]
 1. [ODD Summer]

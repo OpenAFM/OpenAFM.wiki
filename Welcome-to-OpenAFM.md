@@ -1,4 +1,5 @@
 # Welcome to the OpenAFM wiki!
+_Driving the development of an Open-source Atomic Force Microscope_
 
 (Intro)
 

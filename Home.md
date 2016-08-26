@@ -1,11 +1,11 @@
 # Open AFM
 _Driving the development of an Open-source Atomic Force Microscope_ :microscope:
 
-[1. What is AFM?]
-1. [So What is **OpenAFM**?]
-1. [Wait, but Why?]
-1. [ODD Summer]
-1. [OpenAFM 2016]
+1. [What is AFM?](## What is AFM?)
+1. [So What is **OpenAFM**?](## So What is **OpenAFM**?)
+1. [Wait, but Why?](## Wait, but why?)
+1. [ODD Summer](ODD Summer)
+1. [OpenAFM 2016](OpenAFM 2106)
 
 ## What is AFM?
 Atomic Force Microscopy (AFM) is a technique for studying tiny features on a surface. 

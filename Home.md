@@ -1,3 +1,9 @@
-Welcome to the AFM wiki!
+# Welcome to the OpenAFM wiki!
 
-[Source](https://github.com/OpenAFM/AFM/tree/master/Software/2016) for the latest version GUI
+(Intro)
+
+## ODD Summer
+(Intro to ODD summer initiative and past progress)
+
+## OpenAFM 2016
+(Current status and a quick rundown of our progress)

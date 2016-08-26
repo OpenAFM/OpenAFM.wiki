@@ -6,6 +6,9 @@ This supports the AFM structure and holds the piezoelectric buzzer and wiring in
 
 Estimated Print Time: 2 hours 30 minutes.
 
+CAD Files: [stl](OpenAFM/Mechanics/Parts_STL/Head_Bottom - Part 1.stl "Head Bottom.stl"), 
+[Solidworks](OpenAFM/Mechanics/Parts_STL/Head_Bottom - Part 1.stl "Head Bottom Solidworks")
+
 ### Sample Holder
 
 Platform that is joined to the piezoelectric buzzer, holds and moves the sample when the buzzer deforms. 

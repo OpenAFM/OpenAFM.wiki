@@ -9,7 +9,7 @@ When we say tiny, we mean a thousand times smaller than the width of a human hai
 Commerical AFM's are able to detect particles on the order of 1nm, a THOUSAND times more than you would be able to see with the best optical microscope!
 
 **So how does it work?**
-Since the smallest wavelength of visible light is around 400nm, much bigger than the nano-features say, 
+Since the smallest wavelength of visible light is around 400nm, much bigger than the nano-features say 
 
 (Intro)
 

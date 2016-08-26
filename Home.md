@@ -2,23 +2,25 @@
 _Driving the development of an Open-source Atomic Force Microscope_ :microscope:
 
 ## What is AFM?
-
-
-
 Atomic Force Microscopy (AFM) is a technique for studying tiny features on a surface. 
 
 When we say tiny, we mean a thousand times smaller than the width of a human hair. 
 
-Commercial AFM's are able to detect particles on the order of 1nm, a THOUSAND times more than you would be able to see with the best optical microscope!
+Commerical AFM's are able to detect particles in the order of 1nm, a THOUSAND times more than you would be able to see with the typical optical microscope that you used in your science classes!
 
 **So how does it work?**
-Since the smallest wavelength of visible light is around 400nm, much bigger than the features 
 
-(Intro)
+The smallest wavelength of visible light is around 400nm. Even with advanced special multiple scattering techniques it can be difficult to clearly see the nano-particles less than 100m; they are just too small to "catch" the light.
+
+AFM uses light too, but in a different way. 
+
+![AFM](https://github.com/OpenAFM/OpenAFM/blob/master/Media_and_Resources/Media/2016/Animations/OpenAFM_GITgen.gif)
+
+
 
 Sub-nano-meter resolution, up to 50μΜ scan size.
 
-## So What is OpenAFM?
+## So What is **OpenAFM**?
 
 ## Wait, but why?
 

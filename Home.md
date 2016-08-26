@@ -1,6 +1,12 @@
 # Open AFM
 _Driving the development of an Open-source Atomic Force Microscope_ :microscope:
 
+1. [What is AFM?]
+1. [So What is **OpenAFM**?]
+1. [Wait, but Why?]
+1. [ODD Summer]
+1. [OpenAFM 2016]
+
 ## What is AFM?
 Atomic Force Microscopy (AFM) is a technique for studying tiny features on a surface. 
 
@@ -15,7 +21,6 @@ The smallest wavelength of visible light is around 400nm. Even with advanced spe
 AFM uses light too, but in a different way. 
 
 ![AFM](https://github.com/OpenAFM/OpenAFM/blob/master/Media_and_Resources/Media/2016/Animations/OpenAFM_GITgen.gif)
-
 
 
 Sub-nano-meter resolution, up to 50μΜ scan size.

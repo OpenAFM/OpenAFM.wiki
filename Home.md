@@ -20,7 +20,7 @@ The smallest wavelength of visible light is around 400nm. Even with advanced spe
 
 AFM uses light too, but in a different way. 
 
-![AFM](https://github.com/OpenAFM/OpenAFM/blob/master/Media_and_Resources/Media/2016/Animations/OpenAFM_GITgen.gif)
+![AFM](https://github.com/OpenAFM/OpenAFM/blob/master/Media_and_Resources/2016/Media/Animations/OpenAFM_GITgen.gif)
 
 
 Sub-nano-meter resolution, up to 50μΜ scan size.
